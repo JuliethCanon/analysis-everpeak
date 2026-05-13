@@ -19,18 +19,24 @@ The project includes:
 
 ---
 
-# How to Run the Project ▶️
+# Notebook Access ▶️
+This project was developed using Google Colab and can be opened directly as a Jupyter Notebook (`.ipynb`) file.
 
-## Google Colab
-
-1. Open the `.ipynb` notebook file using Google Colab.
-2. Upload the required datasets if necessary.
-3. Run the notebook cells sequentially from top to bottom.
-4. Do not skip preprocessing or cleaning sections, since later analysis depends on previous transformations.
-
+Run the notebook cells sequentially to reproduce the full analysis workflow
 ---
 
 # Datasets Used
+
+## `plans`
+Contains information about the mobile plans offered by ConnectaTel.
+
+### Main columns:
+- `plan`
+- included messages
+- included call minutes
+- pricing information
+
+This dataset was mainly used as a reference during the exploratory analysis to better understand plan structures, compare customer usage against plan limits, and support business insights related to consumption behavior and plan optimization.
 
 ## `users`
 Contains customer demographic and subscription information.
