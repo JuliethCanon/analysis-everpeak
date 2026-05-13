@@ -19,11 +19,6 @@ The project includes:
 
 ---
 
-## Open Notebook in Google Colab
-
-[Click here to open the notebook](https://colab.research.google.com/drive/1oFStcDqp7XhFFqXB6oD6J6BPPY-F5cPg?usp=sharing)
----
-
 # Datasets Used
 
 ## `plans`
@@ -222,6 +217,10 @@ The workflow was designed sequentially, meaning later sections depend on previou
 ✅ Executive insights completed  
 
 ---
+
+# Open Notebook in Google Colab 🚀
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1oFStcDqp7XhFFqXB6oD6J6BPPY-F5cPg?usp=sharing)
 
 # Author
 Julieth Canon Lara
