@@ -19,10 +19,9 @@ The project includes:
 
 ---
 
-# Notebook Access ▶️
-This project was developed using Google Colab and can be opened directly as a Jupyter Notebook (`.ipynb`) file.
+## Open Notebook in Google Colab
 
-Run the notebook cells sequentially to reproduce the full analysis workflow
+[Click here to open the notebook](https://colab.research.google.com/drive/1oFStcDqp7XhFFqXB6oD6J6BPPY-F5cPg?usp=sharing)
 ---
 
 # Datasets Used
